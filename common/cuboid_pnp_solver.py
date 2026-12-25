@@ -40,12 +40,12 @@ class CuboidPNPSolver(object):
         self._camera_intrinsic_matrix = new_intrinsic_matrix
 
     def set_dist_coeffs(self, dist_coeffs):
-        """Sets the camera intrinsic matrix"""
+        """Sets the camera distortion coefficients"""
         self._dist_coeffs = dist_coeffs
 
     def solve_pnp(self, cuboid2d_points, pnp_algorithm=None):
         """
-        Detects the rotation and traslation
+        Detects the rotation and translation
         of a cuboid object from its vertexes'
         2D location in the image
         """

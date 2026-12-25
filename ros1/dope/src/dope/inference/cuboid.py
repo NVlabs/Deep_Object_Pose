@@ -20,7 +20,7 @@ class CuboidVertexType(IntEnum):
     RearBottomLeft = 6
     RearBottomRight = 7
     Center = 8
-    TotalCornerVertexCount = 8 # Corner vertexes doesn't include the center point
+    TotalCornerVertexCount = 8 # Corner vertexes don't include the center point
     TotalVertexCount = 9
 
 # List of the vertex indexes in each line edges of the cuboid
