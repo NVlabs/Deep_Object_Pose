@@ -2,7 +2,7 @@
 things needed 
 
 predictions for image 
-ground thruth for that image 
+ground truth for that image 
 3d model loaded 
 
 compare the poses.

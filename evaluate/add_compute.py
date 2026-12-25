@@ -2,7 +2,7 @@
 things needed 
 
 predictions for image 
-ground thruth for that image 
+ground truth for that image 
 3d model loaded 
 
 compare the poses.
@@ -251,7 +251,7 @@ data_thruth = get_all_entries(opt.data,"*.json")
 data_prediction = get_all_entries(opt.data_prediction,"*.json")
 
 
-print('number of ground thruths found',len(data_thruth))
+print('number of ground truths found',len(data_thruth))
 print("number of predictions found",len(data_prediction))
 
 meshes_gt = get_models(opt.models,'_gt')
@@ -520,7 +520,7 @@ pickle.dump(count_by_object,open(f'{opt.outf}/count_all_annotations.p','wb'))
 pickle.dump(adds_all,open(f'{opt.outf}/adds_all.p','wb'))
 
 count_by_object_guesses["all"] = count_all_guesses
-pickle.dump(count_by_object,open(f'{opt.outf}/count_all_guesses.p','wb'))
+pickle.dump(count_by_object_guesses,open(f'{opt.outf}/count_all_guesses.p','wb'))
 
 
 labels = []
